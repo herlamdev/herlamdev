@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 310" width="880" height="310" role="img" aria-label="herlamdev cybersecurity terminal profile card">
+  <defs>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05080F"/>
+      <stop offset="55%" stop-color="#0A101D"/>
+      <stop offset="100%" stop-color="#0F0B1E"/>
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF88"/>
+      <stop offset="50%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00FF88" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00FF88" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="termClip">
+      <rect x="2" y="2" width="876" height="306" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; }
+    .title { font-size: 13px; fill: #94A3B8; font-weight: 600; }
+    .prompt { font-size: 14px; fill: #00FF88; font-weight: 700; }
+    .cmd { font-size: 14px; fill: #E2E8F0; }
+    .key { font-size: 13.5px; fill: #00E5FF; font-weight: 600; }
+    .val { font-size: 13.5px; fill: #E2E8F0; }
+    .accent { font-size: 13.5px; fill: #00FF88; }
+    .violet { font-size: 13.5px; fill: #A78BFA; }
+    .muted { font-size: 12px; fill: #64748B; }
+    .cursor { fill: #00FF88; animation: blink 1.1s steps(1, end) infinite; }
+    .pulse { animation: pulseGlow 2.6s ease-in-out infinite; }
+    .scan { animation: scanMove 6s linear infinite; }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @keyframes scanMove {
+      0% { transform: translateY(-40px); }
+      100% { transform: translateY(310px); }
+    }
+  </style>
+
+  <!-- Base container -->
+  <rect x="1.5" y="1.5" width="877" height="307" rx="14" fill="url(#bgDark)" stroke="url(#borderGlow)" stroke-width="1.5"/>
+
+  <!-- Subtle cyber grid & scanline -->
+  <g clip-path="url(#termClip)" opacity="0.14">
+    <path d="M0 78 H880 M0 118 H880 M0 158 H880 M0 198 H880 M0 238 H880 M0 278 H880" stroke="#1E293B" stroke-width="1"/>
+    <path d="M220 38 V310 M440 38 V310 M660 38 V310" stroke="#1E293B" stroke-width="1"/>
+  </g>
+  <g clip-path="url(#termClip)">
+    <rect class="scan" x="0" y="0" width="880" height="36" fill="url(#scanGrad)"/>
+  </g>
+
+  <!-- Terminal top bar -->
+  <path d="M15.5 2 H864.5 A13.5 13.5 0 0 1 878 15.5 V38 H2 V15.5 A13.5 13.5 0 0 1 15.5 2 Z" fill="#0C1322"/>
+  <line x1="2" y1="38" x2="878" y2="38" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="24" cy="20" r="5.5" fill="#EF4444"/>
+  <circle cx="44" cy="20" r="5.5" fill="#F59E0B"/>
+  <circle cx="64" cy="20" r="5.5" fill="#00FF88"/>
+  <text x="440" y="24" text-anchor="middle" class="mono title">herlamdev@sec-lab: ~/profile — zsh</text>
+  <circle class="pulse" cx="812" cy="20" r="4" fill="#00FF88"/>
+  <text x="824" y="24" class="mono muted">ONLINE</text>
+
+  <!-- Terminal command line -->
+  <text x="26" y="68" class="mono prompt">herlamdev@sec-lab<tspan class="muted">:~$</tspan> <tspan class="cmd">cat ./identity.json</tspan></text>
+
+  <!-- JSON output -->
+  <text x="26" y="96" class="mono muted">{</text>
+
+  <text x="48" y="120" class="mono key">"handle"</text>
+  <text x="195" y="120" class="mono muted">:</text>
+  <text x="212" y="120" class="mono accent">"@herlamdev"<tspan class="muted">,</tspan></text>
+
+  <text x="48" y="144" class="mono key">"focus"</text>
+  <text x="195" y="144" class="mono muted">:</text>
+  <text x="212" y="144" class="mono val">["Cybersecurity", "Ethical Hacking", "Network Security", "Web Security"],</text>
+
+  <text x="48" y="168" class="mono key">"systems"</text>
+  <text x="195" y="168" class="mono muted">:</text>
+  <text x="212" y="168" class="mono val">["Linux Administration", "IT Infrastructure", "Security Research"],</text>
+
+  <text x="48" y="192" class="mono key">"ethos"</text>
+  <text x="195" y="192" class="mono muted">:</text>
+  <text x="212" y="192" class="mono violet">"Learn deeply, test ethically, defend responsibly"<tspan class="muted">,</tspan></text>
+
+  <text x="48" y="216" class="mono key">"contact"</text>
+  <text x="195" y="216" class="mono muted">:</text>
+  <text x="212" y="216" class="mono accent">"herlambang.dev.real@gmail.com"</text>
+
+  <text x="26" y="242" class="mono muted">}</text>
+
+  <!-- Active prompt with blinking cursor -->
+  <text x="26" y="276" class="mono prompt">herlamdev@sec-lab<tspan class="muted">:~$</tspan> <tspan class="cmd">./explore.sh --mode=defensive-and-research</tspan> <tspan class="cursor">█</tspan></text>
+</svg>
